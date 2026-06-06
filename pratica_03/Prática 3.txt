@@ -1,0 +1,1 @@
+A prática pede que o aluno leia o arquivo Produto.txt, extraia apenas o código e insira esses códigos em uma árvore binária balanceada. O arquivo possui registros separados por ;, como 01;Chai;..., então o código está antes do primeiro ponto e vírgula. Depois imprima o arquivo em formato de árvore.
